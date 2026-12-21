@@ -1,0 +1,7 @@
+node_modules/
+*.db
+*.db-*
+*.hash
+*.log
+.env*
+.DS_Store

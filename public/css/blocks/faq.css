@@ -1,0 +1,29 @@
+.faq {
+  max-width: 760px;
+}
+.faq__section {
+  scroll-margin-top: calc(var(--header-h) + 20px);
+  margin-bottom: 40px;
+}
+.faq__title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.faq__text {
+  margin: 0 0 12px;
+  color: var(--c-muted);
+  font-size: 17px;
+}
+.faq__steps {
+  margin: 0;
+  padding-left: 22px;
+  display: grid;
+  gap: 8px;
+  font-size: 17px;
+}
+.faq__text a,
+.faq__steps a {
+  color: var(--c-brand);
+  font-weight: 700;
+}

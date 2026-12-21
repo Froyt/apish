@@ -1,0 +1,28 @@
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 40px;
+  background: var(--c-surface);
+  border: 2px dashed var(--c-line);
+  border-radius: var(--r);
+}
+.empty__icon {
+  font-size: 40px;
+  line-height: 1;
+}
+.empty__title {
+  font-size: 20px;
+  font-weight: 700;
+}
+.empty__text {
+  margin: 0 0 12px;
+  color: var(--c-muted);
+  max-width: 46ch;
+}
+@media (max-width: 520px) {
+  .empty {
+    padding: 24px;
+  }
+}

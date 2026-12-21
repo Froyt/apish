@@ -1,0 +1,79 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(245, 246, 251, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--c-line);
+}
+.header__inner {
+  max-width: 1200px;
+  min-height: var(--header-h);
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px 12px;
+}
+.header__logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--f-display);
+  font-weight: 800;
+  font-size: 21px;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+/* Значок-билетик с вырезами по бокам */
+.header__mark {
+  width: 28px;
+  height: 20px;
+  background: var(--c-sun);
+  border-radius: 3px;
+  -webkit-mask:
+    radial-gradient(circle 4.5px at 0 50%, #0000 97%, #000) 0 0 / 51% 100% no-repeat,
+    radial-gradient(circle 4.5px at 100% 50%, #0000 97%, #000) 100% 0 / 51% 100% no-repeat;
+  mask:
+    radial-gradient(circle 4.5px at 0 50%, #0000 97%, #000) 0 0 / 51% 100% no-repeat,
+    radial-gradient(circle 4.5px at 100% 50%, #0000 97%, #000) 100% 0 / 51% 100% no-repeat;
+  transform: rotate(-8deg);
+}
+.header__nav {
+  display: flex;
+  gap: 4px;
+  margin-left: 20px;
+}
+.header__link {
+  text-decoration: none;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 15px;
+  white-space: nowrap;
+}
+.header__link:hover {
+  background: var(--c-soft);
+}
+.header__link[aria-current="page"] {
+  background: var(--c-ink);
+  color: #fff;
+}
+.header__user {
+  margin-left: auto;
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+}
+@media (max-width: 640px) {
+  .header__inner {
+    flex-wrap: wrap;
+  }
+  .header__nav {
+    order: 3;
+    width: 100%;
+    margin-left: 0;
+    overflow-x: auto;
+  }
+}

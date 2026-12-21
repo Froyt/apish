@@ -1,0 +1,75 @@
+.form {
+  display: grid;
+  gap: 14px;
+  max-width: 460px;
+}
+.form__row {
+  display: grid;
+  gap: 6px;
+}
+.form__label {
+  font-size: 14px;
+  font-weight: 700;
+}
+.form__field {
+  font: inherit;
+  width: 100%;
+  padding: 13px 15px;
+  border: 2px solid var(--c-line);
+  border-radius: var(--r-s);
+  background: var(--c-surface);
+  color: var(--c-ink);
+}
+.form__field:focus {
+  border-color: var(--c-brand);
+  outline: 0;
+}
+.form__field::placeholder {
+  color: #8a8fac;
+}
+.form__hint {
+  font-size: 13px;
+  color: var(--c-muted);
+}
+.form__error {
+  color: var(--c-danger);
+  font-weight: 700;
+  font-size: 14px;
+}
+.form__error:empty {
+  display: none;
+}
+.form__password {
+  position: relative;
+}
+.form__password .form__field {
+  padding-right: 92px;
+}
+.form__toggle {
+  position: absolute;
+  right: 6px;
+  top: 50%;
+  transform: translateY(-50%);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--c-brand);
+  background: none;
+  border: 0;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.form__toggle:hover {
+  background: var(--c-soft);
+}
+.form--wide {
+  max-width: none;
+  grid-template-columns: 1fr 1fr auto;
+  align-items: end;
+}
+@media (max-width: 640px) {
+  .form--wide {
+    grid-template-columns: 1fr;
+  }
+}

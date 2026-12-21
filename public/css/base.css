@@ -1,0 +1,63 @@
+:root {
+  --c-paper: #f5f6fb;
+  --c-surface: #fff;
+  --c-ink: #12183a;
+  --c-muted: #5a6083;
+  --c-line: #dcdfee;
+  --c-soft: #eceefa;
+  --c-brand: #2740ff;
+  --c-brand-d: #1a2fd1;
+  --c-sun: #ffd23f;
+  --c-sun-d: #f0b800;
+  --c-danger: #c52a1b;
+  --c-danger-bg: #fde9e6;
+  --c-ok: #157a4a;
+  --r: 20px;
+  --r-s: 12px;
+  --f-display: "Unbounded", "Arial Black", "Segoe UI", system-ui, sans-serif;
+  --f-text: "Manrope", "Segoe UI", system-ui, sans-serif;
+  --header-h: 68px;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: var(--f-text);
+  font-size: 16px;
+  color: var(--c-ink);
+  background: var(--c-paper);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-family: var(--f-display);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+a {
+  color: inherit;
+}
+img,
+svg {
+  max-width: 100%;
+}
+:focus-visible {
+  outline: 3px solid var(--c-brand);
+  outline-offset: 2px;
+}
+[hidden] {
+  display: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

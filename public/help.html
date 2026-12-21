@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Афиша: концерты, театр, кино и стендап. Выбирайте места на схеме зала и бронируйте билеты онлайн." />
+    <title>Помощь — Афиша</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/blocks/page.css" />
+    <link rel="stylesheet" href="/css/blocks/header.css" />
+    <link rel="stylesheet" href="/css/blocks/user.css" />
+    <link rel="stylesheet" href="/css/blocks/button.css" />
+    <link rel="stylesheet" href="/css/blocks/hero.css" />
+    <link rel="stylesheet" href="/css/blocks/search.css" />
+    <link rel="stylesheet" href="/css/blocks/chips.css" />
+    <link rel="stylesheet" href="/css/blocks/card.css" />
+    <link rel="stylesheet" href="/css/blocks/empty.css" />
+    <link rel="stylesheet" href="/css/blocks/event.css" />
+    <link rel="stylesheet" href="/css/blocks/seatmap.css" />
+    <link rel="stylesheet" href="/css/blocks/checkout.css" />
+    <link rel="stylesheet" href="/css/blocks/form.css" />
+    <link rel="stylesheet" href="/css/blocks/ticket.css" />
+    <link rel="stylesheet" href="/css/blocks/claim.css" />
+    <link rel="stylesheet" href="/css/blocks/auth.css" />
+    <link rel="stylesheet" href="/css/blocks/toast.css" />
+    <link rel="stylesheet" href="/css/blocks/dialog.css" />
+    <link rel="stylesheet" href="/css/blocks/faq.css" />
+    <link rel="stylesheet" href="/css/blocks/footer.css" />
+  </head>
+  <body class="page">
+    <header class="header">
+      <div class="header__inner">
+        <a class="header__logo" href="/"><span class="header__mark" aria-hidden="true"></span>афиша</a>
+        <nav class="header__nav" aria-label="Основное меню">
+          <a class="header__link" href="/">Мероприятия</a>
+          <a class="header__link" href="/tickets.html">Мои билеты</a>
+        </nav>
+        <div class="header__user" id="user-slot"></div>
+      </div>
+    </header>
+    <main class="page__main">
+      <h1 class="page__title">Помощь</h1>
+      <div class="faq">
+        <section class="faq__section" id="booking">
+          <h2 class="faq__title">Как забронировать билеты</h2>
+          <ol class="faq__steps">
+            <li>Найдите мероприятие на <a href="/">главной</a>: по названию, городу, дате или категории.</li>
+            <li>Откройте его и выберите сеанс.</li>
+            <li>Нажмите на свободные места на схеме зала. Для группы укажите число зрителей и нажмите «Подобрать». Система сначала выбирает обычные места, затем VIP. Места могут находиться в разных рядах. Проверьте выбор перед оформлением.</li>
+            <li>Нажмите «Забронировать». Если вы не вошли в аккаунт, укажите имя и email.</li>
+          </ol>
+          <p class="faq__text" style="margin-top:12px">После брони вы получите код из 8 символов. Сохраните его: по нему бронь можно найти и отменить.</p>
+        </section>
+        <section class="faq__section" id="cancel">
+          <h2 class="faq__title">Отмена брони</h2>
+          <p class="faq__text">Откройте <a href="/tickets.html">«Мои билеты»</a> и нажмите «Отменить бронь». Места сразу станут доступны другим. Отменить можно только бронь на сеанс, который ещё не прошёл.</p>
+          <p class="faq__text">Если вы бронировали без аккаунта, на той же странице введите email и код брони.</p>
+        </section>
+        <section class="faq__section" id="account">
+          <h2 class="faq__title">Аккаунт и вход</h2>
+          <p class="faq__text">В аккаунте все брони хранятся в одном месте, а имя и email подставляются при бронировании. <a href="/login.html?mode=register">Создайте аккаунт</a> за минуту: нужны имя, email и пароль от 8 символов.</p>
+          <p class="faq__text">Бронировали без аккаунта? Войдите, откройте «Мои билеты» и добавьте бронь по email и коду.</p>
+        </section>
+        <section class="faq__section" id="contacts">
+          <h2 class="faq__title">Контакты</h2>
+          <p class="faq__text">Вопросы по броням и работе сайта: <a href="mailto:help@afisha.example">help@afisha.example</a>. Укажите код брони, и мы ответим быстрее.</p>
+        </section>
+      </div>
+    </main>
+    <footer class="footer" id="footer"></footer>
+    <script src="/js/api.js"></script>
+    <script src="/js/ui.js"></script>
+    <script src="/js/auth.js"></script>
+    <script src="/js/footer.js"></script>
+      </body>
+</html>

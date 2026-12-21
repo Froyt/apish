@@ -1,0 +1,21 @@
+.claim {
+  margin-top: 32px;
+  background: var(--c-surface);
+  border: 1px solid var(--c-line);
+  border-radius: var(--r);
+  padding: 4px 22px;
+}
+.claim[open] {
+  padding-bottom: 22px;
+}
+.claim__summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 16px 0;
+}
+.claim[open] .claim__summary {
+  padding-bottom: 8px;
+}
+.claim .form__hint {
+  margin: 0 0 16px;
+}

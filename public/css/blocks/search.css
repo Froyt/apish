@@ -1,0 +1,56 @@
+.search {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr 1fr;
+  background: var(--c-surface);
+  border: 2px solid var(--c-line);
+  border-radius: 22px;
+  padding: 4px;
+}
+.search:focus-within {
+  border-color: var(--c-brand);
+}
+.search__field {
+  font: inherit;
+  font-weight: 600;
+  padding: 14px 18px;
+  border: 0;
+  border-radius: 16px;
+  background: transparent;
+  color: var(--c-ink);
+  width: 100%;
+  min-width: 0;
+}
+.search__field:focus {
+  outline: 0;
+  background: var(--c-soft);
+}
+.search__field::placeholder {
+  color: var(--c-muted);
+  font-weight: 500;
+}
+/* Разделители между полями — как линия отрыва на билете */
+.search__field + .search__field {
+  border-left: 2px dashed var(--c-line);
+  border-radius: 0 16px 16px 0;
+}
+select.search__field {
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  padding-right: 40px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%2312183a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1 1.5 6 6 6-6'/%3E%3C/svg%3E")
+    no-repeat right 18px center;
+}
+select.search__field:focus {
+  background-color: var(--c-soft);
+}
+@media (max-width: 700px) {
+  .search {
+    grid-template-columns: 1fr;
+  }
+  .search__field + .search__field {
+    border-left: 0;
+    border-top: 2px dashed var(--c-line);
+    border-radius: 0 0 16px 16px;
+  }
+}

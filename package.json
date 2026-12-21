@@ -1,0 +1,15 @@
+{
+  "name": "afisha",
+  "version": "1.0.0",
+  "description": "АИС поиска и бронирования билетов на мероприятия",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --no-warnings server.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

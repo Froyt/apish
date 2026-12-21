@@ -1,0 +1,117 @@
+.seatmap {
+  background: var(--c-surface);
+  border: 1px solid var(--c-line);
+  border-radius: var(--r);
+  padding: 24px 20px 20px;
+}
+.seatmap__grid {
+  max-width: 540px;
+  margin: 0 auto;
+}
+/* Сцена — дуга над залом */
+.seatmap__stage {
+  height: 34px;
+  max-width: 420px;
+  margin: 0 auto 26px;
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  background: linear-gradient(var(--c-ink), #2b3466);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+.seatmap__row {
+  display: grid;
+  grid-template-columns: 22px repeat(6, minmax(0, 1fr)) 14px repeat(6, minmax(0, 1fr));
+  gap: 5px;
+  margin-bottom: 5px;
+  align-items: center;
+}
+.seatmap__num {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--c-muted);
+}
+.seatmap__seat {
+  aspect-ratio: 1;
+  width: 100%;
+  padding: 0;
+  border-radius: 9px 9px 4px 4px;
+  border: 0;
+  background: var(--c-surface);
+  color: var(--c-ink);
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: inset 0 0 0 2px var(--c-line);
+}
+.seatmap__seat:hover {
+  box-shadow: inset 0 0 0 2px var(--c-ink);
+}
+.seatmap__seat--vip {
+  background: #fff6d1;
+  box-shadow: inset 0 0 0 2px var(--c-sun-d);
+}
+.seatmap__seat--taken {
+  background: repeating-linear-gradient(135deg, #e6e8f2 0 4px, #f3f4fa 4px 8px);
+  color: transparent;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+.seatmap__seat--taken:hover {
+  box-shadow: none;
+}
+.seatmap__seat--selected,
+.seatmap__seat--selected:hover {
+  background: var(--c-brand);
+  color: #fff;
+  box-shadow: none;
+}
+.seatmap__legend {
+  display: flex;
+  gap: 8px 20px;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+.seatmap__legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+.seatmap__swatch {
+  width: 16px;
+  height: 14px;
+  border-radius: 5px 5px 2px 2px;
+  background: var(--c-surface);
+  box-shadow: inset 0 0 0 2px var(--c-line);
+}
+.seatmap__swatch--vip {
+  background: #fff6d1;
+  box-shadow: inset 0 0 0 2px var(--c-sun-d);
+}
+.seatmap__swatch--selected {
+  background: var(--c-brand);
+  box-shadow: none;
+}
+.seatmap__swatch--taken {
+  background: repeating-linear-gradient(135deg, #e6e8f2 0 3px, #f3f4fa 3px 6px);
+  box-shadow: none;
+}
+@media (max-width: 480px) {
+  .seatmap {
+    padding: 18px 10px 16px;
+  }
+  .seatmap__row {
+    gap: 3px;
+    grid-template-columns: 18px repeat(6, minmax(0, 1fr)) 8px repeat(6, minmax(0, 1fr));
+  }
+  .seatmap__seat {
+    font-size: 10px;
+    border-radius: 6px 6px 3px 3px;
+  }
+}

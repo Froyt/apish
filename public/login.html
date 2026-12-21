@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="description" content="Афиша: концерты, театр, кино и стендап. Выбирайте места на схеме зала и бронируйте билеты онлайн." />
+    <title>Вход — Афиша</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/base.css" />
+    <link rel="stylesheet" href="/css/blocks/page.css" />
+    <link rel="stylesheet" href="/css/blocks/header.css" />
+    <link rel="stylesheet" href="/css/blocks/user.css" />
+    <link rel="stylesheet" href="/css/blocks/button.css" />
+    <link rel="stylesheet" href="/css/blocks/hero.css" />
+    <link rel="stylesheet" href="/css/blocks/search.css" />
+    <link rel="stylesheet" href="/css/blocks/chips.css" />
+    <link rel="stylesheet" href="/css/blocks/card.css" />
+    <link rel="stylesheet" href="/css/blocks/empty.css" />
+    <link rel="stylesheet" href="/css/blocks/event.css" />
+    <link rel="stylesheet" href="/css/blocks/seatmap.css" />
+    <link rel="stylesheet" href="/css/blocks/checkout.css" />
+    <link rel="stylesheet" href="/css/blocks/form.css" />
+    <link rel="stylesheet" href="/css/blocks/ticket.css" />
+    <link rel="stylesheet" href="/css/blocks/claim.css" />
+    <link rel="stylesheet" href="/css/blocks/auth.css" />
+    <link rel="stylesheet" href="/css/blocks/toast.css" />
+    <link rel="stylesheet" href="/css/blocks/dialog.css" />
+    <link rel="stylesheet" href="/css/blocks/footer.css" />
+  </head>
+  <body class="page">
+    <header class="header">
+      <div class="header__inner">
+        <a class="header__logo" href="/"><span class="header__mark" aria-hidden="true"></span>афиша</a>
+        <nav class="header__nav" aria-label="Основное меню">
+          <a class="header__link" href="/">Мероприятия</a>
+          <a class="header__link" href="/tickets.html">Мои билеты</a>
+        </nav>
+        <div class="header__user" id="user-slot"></div>
+      </div>
+    </header>
+    <main class="page__main">
+      <div class="auth">
+        <div class="auth__aside">
+          <h2 class="auth__headline">Билеты всегда под рукой</h2>
+          <ul class="auth__perks">
+            <li>Все брони в одном месте</li>
+            <li>Отмена в один клик</li>
+            <li>Не нужно вводить данные при каждой покупке</li>
+          </ul>
+        </div>
+        <div class="auth__panel">
+          <div class="auth__tabs" role="tablist">
+            <button class="auth__tab" role="tab" data-mode="login" aria-selected="true">Вход</button>
+            <button class="auth__tab" role="tab" data-mode="register" aria-selected="false">Регистрация</button>
+          </div>
+          <h1 class="auth__title" id="title"></h1>
+          <p class="auth__text" id="text"></p>
+          <form class="form" id="form">
+            <div class="form__row" id="name-row" hidden>
+              <label class="form__label" for="name">Имя</label>
+              <input class="form__field" id="name" name="name" autocomplete="name" maxlength="60" placeholder="Как вас зовут" />
+            </div>
+            <div class="form__row">
+              <label class="form__label" for="email">Email</label>
+              <input class="form__field" id="email" name="email" type="email" required autocomplete="email" placeholder="name@example.com" />
+            </div>
+            <div class="form__row">
+              <label class="form__label" for="password">Пароль</label>
+              <div class="form__password">
+                <input class="form__field" id="password" name="password" type="password" required minlength="8" autocomplete="current-password" />
+                <button class="form__toggle" id="toggle" type="button">Показать</button>
+              </div>
+              <span class="form__hint" id="hint" hidden>Не короче 8 символов</span>
+            </div>
+            <div class="form__error" id="error" role="alert"></div>
+            <button class="button button--block" id="submit"></button>
+          </form>
+        </div>
+      </div>
+    </main>
+    <footer class="footer" id="footer"></footer>
+    <script src="/js/api.js"></script>
+    <script src="/js/ui.js"></script>
+    <script src="/js/auth.js"></script>
+    <script src="/js/footer.js"></script>
+    <script src="/js/login.js"></script>
+  </body>
+</html>
